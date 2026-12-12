@@ -25,5 +25,14 @@ class BillPrint{
 		System.out.println();
 		System.out.println("=================================================================================");
 		System.out.println();
+		
+		//item Prices
+		double Basmathi_Price=250.00;
+		double Dhal_Price=180.00;
+		double Sugar_Price=150.00;
+		double Highland_Price=1200.00;
+		double Yoghurt_Price=50.00;
+		double Flour_Price=120.00;
+		double Soap_Price=160.00;
 	}
 }
