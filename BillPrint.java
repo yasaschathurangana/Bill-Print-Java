@@ -74,5 +74,45 @@ class BillPrint{
 
 		//Final Bill Value
 		double Bill=Total-discount;
+		
+		//Print Bill
+		System.out.println();
+		System.out.println();
+		System.out.println("+------------------------------------------------------------------------------+");
+		System.out.println("|                      _    __  __          _____ _______                      |");
+		System.out.println("|                     (_)  |  \\/  |   /\\   |  __ \\__   __|                     |");
+		System.out.println("|                      _   | \\  / |  /  \\  | |__) | | |                        |");
+		System.out.println("|                     | |  | |\\/| | / /\\ \\ |  _  /  | |                        |");
+		System.out.println("|                     | |  | |  | |/ ____ \\| | \\ \\  | |                        |");
+		System.out.println("|                     |_|  |_|  |_/_/    \\_\\_|  \\_\\ |_|                        |");
+		System.out.println("|                           225,Galle Road,Panadura.                           |");
+		System.out.println("|                                                                              |");
+		System.out.println("+------------------------------------------------------------------------------+");
+		System.out.printf ("|                              # Tel  : %-39s| \n",phone);
+		System.out.printf ("|                              # Name : %-39s| \n",cust_name);
+		System.out.println("+-----------------------+-------------+--------------------+-------------------+");
+		System.out.printf ("|                       |     Qty     |     unit price     |       Price       | \n");
+		System.out.println("+-----------------------+-------------+--------------------+-------------------+");
+		System.out.printf ("| # Basmathi            |      %-4d   |         %-8.1f   |        %-8.1f   | \n",Basmathi,Basmathi_Price,Basmathi_total);
+		System.out.println("|                       |             |                    |                   |");
+		System.out.printf ("| # Dhal                |      %-4d   |         %-8.1f   |        %-8.1f   | \n",Dhal,Dhal_Price,Dhal_total);
+		System.out.println("|                       |             |                    |                   |");
+		System.out.printf ("| # Sugar               |      %-4d   |         %-8.1f   |        %-8.1f   | \n",Sugar,Sugar_Price,Sugar_total);
+		System.out.println("|                       |             |                    |                   |");
+		System.out.printf ("| # Highland            |      %-4d   |         %-8.1f   |        %-8.1f   | \n",Highland,Highland_Price,Highland_total);
+		System.out.println("|                       |             |                    |                   |");
+		System.out.printf ("| # Yoghurt             |      %-4d   |         %-8.1f   |        %-8.1f   | \n",Yoghurt,Yoghurt_Price,Yoghurt_total);
+		System.out.println("|                       |             |                    |                   |");
+		System.out.printf ("| # Flour               |      %-4d   |         %-8.1f   |        %-8.1f   | \n",Flour,Flour_Price,Flour_total);
+		System.out.println("|                       |             |                    |                   |");
+		System.out.printf ("| # Soap                |      %-4d   |         %-8.1f   |        %-8.1f   | \n",Soap,Soap_Price,Soap_total);
+		System.out.println("|                       |             |                    |                   |");
+		System.out.println("+-----------------------+-------------+--------------------+-------------------+");
+		System.out.printf ("|                                     |   Total            |          %-8.1f | \n",Total);
+		System.out.println("|                                     +--------------------+-------------------+");
+		System.out.printf ("|                                     |   discount(10%%)    |          %-8.1f | \n",discount);
+		System.out.println("|                                     +--------------------+-------------------+");
+		System.out.printf ("|                                     |   Price            |          %-8.1f | \n",Bill);
+		System.out.println("+-------------------------------------+--------------------+-------------------+");
 	}
 }
