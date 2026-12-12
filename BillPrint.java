@@ -133,5 +133,89 @@ class BillPrint{
 		System.out.println("+---------------------+-----------------------+");
 		
 		System.out.println('\n');
+		
+		//change calculation
+		
+		//change = 5000
+		int LKR_5000 = change / 5000;
+		change = change % 5000;
+		
+		//change = 2000
+		int LKR_2000 = change / 2000;
+		change = change % 2000;
+		
+		//change = 1000
+		int LKR_1000 = change / 1000;
+		change = change % 1000;
+		
+		//change = 500
+		int LKR_500 = change / 500;
+		change = change % 500;
+		
+		//change = 100
+		int LKR_100 = change / 100;
+		change = change % 100;
+		
+		//change = 50
+		int LKR_50 = change / 50;
+		change = change % 50;
+		
+		//change = 20
+		int LKR_20 = change / 20;
+		change = change % 20;
+		
+		//change = 10
+		int LKR_10 = change / 10;
+		change = change % 10;
+		
+		//change = 5
+		int LKR_5 = change / 5;
+		change = change % 5;
+		
+		//change = 2
+		int LKR_2 = change / 2;
+		change = change % 2;
+		
+		//change = 1
+		int LKR_1 = change / 1;
+		change = change % 1;
+		
+		//num of coins
+		int NoOfCoins = LKR_10+LKR_5+LKR_2+LKR_1;
+		
+		//num of notes
+		int NoOfNotes = LKR_5000+LKR_2000+LKR_1000+LKR_500+LKR_100+LKR_50+LKR_20;
+		
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13s|\n","Value", "NO");
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 5000", LKR_5000);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 2000", LKR_2000);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 1000", LKR_1000);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 500", LKR_500);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 100", LKR_100);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 50", LKR_50);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 20", LKR_20);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 10", LKR_10);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 5", LKR_5);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 2", LKR_2);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","Rs 1", LKR_1);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","No of Notes", NoOfNotes);
+		System.out.println("+----------------+------------------+");
+		System.out.printf ("|   %-13s|     %-13d|\n","No of Coins", NoOfCoins);
+		System.out.println("+----------------+------------------+");
+		
+		System.out.println('\n');
 	}
 }
