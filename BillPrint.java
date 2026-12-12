@@ -114,5 +114,24 @@ class BillPrint{
 		System.out.println("|                                     +--------------------+-------------------+");
 		System.out.printf ("|                                     |   Price            |          %-8.1f | \n",Bill);
 		System.out.println("+-------------------------------------+--------------------+-------------------+");
+		
+		System.out.println('\n');
+		
+		System.out.print("Enter customer given amount - ");
+		double cash = input.nextDouble();
+		
+		int change = (int) (cash - Bill);
+		
+		System.out.println('\n');
+		
+		System.out.println("+---------------------+-----------------------+");
+		System.out.printf ("|   %-18s|       %-16.1f|\n","Net Amount", Bill);
+		System.out.println("+---------------------+-----------------------+");
+		System.out.printf ("|   %-18s|       %-16.1f|\n","Cash", cash);
+		System.out.println("+---------------------+-----------------------+");
+		System.out.printf ("|   %-18s|       %-16d|\n","Change", change);
+		System.out.println("+---------------------+-----------------------+");
+		
+		System.out.println('\n');
 	}
 }
