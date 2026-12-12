@@ -56,5 +56,23 @@ class BillPrint{
 		System.out.println();
 		System.out.print("Soap Qty(kg)       - ");
 		int Soap=input.nextInt();
+		
+		//Calculate Prices
+		double Basmathi_total=Basmathi*Basmathi_Price;
+		double Dhal_total=Dhal*Dhal_Price;
+		double Sugar_total=Sugar*Sugar_Price;
+		double Highland_total=Highland*Highland_Price;
+		double Yoghurt_total=Yoghurt*Yoghurt_Price;
+		double Flour_total=Flour*Flour_Price;
+		double Soap_total=Soap*Soap_Price;
+
+		//Total Bill Value
+		double Total=Basmathi_total+Dhal_total+Sugar_total+Highland_total+Yoghurt_total+Flour_total+Soap_total;
+
+		//Add Discount
+		double discount=Total*0.10;
+
+		//Final Bill Value
+		double Bill=Total-discount;
 	}
 }
