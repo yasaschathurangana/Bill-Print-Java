@@ -34,5 +34,27 @@ class BillPrint{
 		double Yoghurt_Price=50.00;
 		double Flour_Price=120.00;
 		double Soap_Price=160.00;
+		
+		//Get Quantities
+		System.out.print("Basmathi Qty(kg)   - ");
+		int Basmathi=input.nextInt();
+		System.out.println();
+		System.out.print("Dhal Qty(kg)       - ");
+		int Dhal=input.nextInt();
+		System.out.println();
+		System.out.print("Sugar Qty(kg)      - ");
+		int Sugar=input.nextInt();
+		System.out.println();
+		System.out.print("Highland Qty(kg)   - ");
+		int Highland=input.nextInt();
+		System.out.println();
+		System.out.print("Yoghurt Qty(kg)    - ");
+		int Yoghurt=input.nextInt();
+		System.out.println();
+		System.out.print("Flour Qty(kg)      - ");
+		int Flour=input.nextInt();
+		System.out.println();
+		System.out.print("Soap Qty(kg)       - ");
+		int Soap=input.nextInt();
 	}
 }
